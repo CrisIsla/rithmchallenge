@@ -20,6 +20,14 @@ To publish, upload the contents of `dist/` to any static host. Paths are
 relative, so it works from a subfolder too. The service worker needs HTTPS
 (or `localhost`).
 
+### Deployment
+
+Every push to `main` is deployed to GitHub Pages by
+`.github/workflows/deploy.yml`, which runs the tests, builds the site and
+publishes `dist/`. The live site is at
+<https://crisisla.github.io/rithmchallenge/>. The repository's Pages source
+must be set to "GitHub Actions" (Settings → Pages).
+
 ## How to play
 
 1. Choose a tempo, a difficulty and a length, then press **Start**.
