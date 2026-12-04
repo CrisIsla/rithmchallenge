@@ -3,6 +3,7 @@ import type { App, Screen, ScreenName } from './app';
 import { AudioEngine } from './audio/engine';
 import { loadSettings, saveSettings, type Settings } from './core/settings';
 import { setLanguage } from './ui/i18n';
+import { registerOffline } from './pwa';
 import { calibrateScreen } from './ui/screens/calibrate';
 import { homeScreen } from './ui/screens/home';
 import { playScreen } from './ui/screens/play';
@@ -67,3 +68,4 @@ const app: App = {
 window.addEventListener('popstate', render);
 applyAppearance();
 render();
+registerOffline();
